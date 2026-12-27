@@ -1,5 +1,6 @@
 +++
 title = "Installation"
+weight = 1
 +++
 
 ## Requirements
@@ -8,37 +9,31 @@ Before installing, make sure the following dependencies are available on your sy
 
 ### System Dependencies
 
-| Tool | Purpose |
-| --- | --- |
-| `git` | Cloning the repository and installing plugins |
-| `curl` | Downloading external resources |
-| `unzip` | Extracting compressed files |
-| `gcc` | Compiling native modules |
-| `make` | Building dependencies |
+- `git` — Cloning the repository and installing plugins
+- `curl` — Downloading external resources
+- `unzip` — Extracting compressed files
+- `gcc` — Compiling native modules
+- `make` — Building dependencies
 
 ### Runtime Dependencies
 
-| Tool | Purpose |
-| --- | --- |
-| `Node.js` | Required by several plugins and LSP servers |
-| `fd` | Fast file finder used by Telescope |
-| `ripgrep` | Fast text search used by Telescope |
+- `Node.js` — Required by several plugins and LSP servers
+- `fd` — Fast file finder used by Telescope
+- `ripgrep` — Fast text search used by Telescope
 
 ### Language Server Protocol (LSP)
 
 Install the appropriate language servers for the languages you work with. Each server provides IDE-like features such as autocomplete, go-to-definition, and diagnostics. The config enables these servers with `vim.lsp.enable`:
 
-| Server | Language |
-| --- | --- |
-| `lua_ls` | Lua |
-| `clangd` | C / C++ |
-| `pyright` | Python |
-| `rust_analyzer` | Rust |
-| `html` | HTML |
-| `cssls` | CSS |
-| `ts_ls` | JavaScript / TypeScript |
-| `nil_ls` | Nix |
-| `marksman` | Markdown |
+- `lua_ls` — Lua
+- `clangd` — C / C++
+- `pyright` — Python
+- `rust_analyzer` — Rust
+- `html` — HTML
+- `cssls` — CSS
+- `ts_ls` — JavaScript / TypeScript
+- `nil_ls` — Nix
+- `marksman` — Markdown
 
 ## Backup Existing Config
 

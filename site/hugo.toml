@@ -1,0 +1,31 @@
+baseURL = "https://rida-hdj.github.io/nvim-simple-config/"
+title = "nvim-simple-config"
+theme = "hugo-dead-simple"
+
+[menu]
+  [[menu.main]]
+    name = "<u>H</u>ome"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "<u>D</u>ocs"
+    url = "/docs/"
+    weight = 2
+
+[params]
+  description = "A simple and minimal Neovim configuration"
+  noSearch = true
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    style = "ayu-dark"
+    lineNumbersInTable = false
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["html", "rss", "json"]
+  page = ["html"]

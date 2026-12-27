@@ -17,9 +17,3 @@ A simple and minimal Neovim configuration designed for developers who want a lig
 - **Git integration** — visual git signs and Lazygit support for version control
 - **File explorer** — Neo-tree file navigation for quick project browsing
 - **Auto-completion** — `nvim-cmp` with LSP, buffer, path, and snippet sources
-
-## Start here
-
-- [Installation](@/docs/install.md)
-- [Keymaps](@/docs/keymaps.md)
-- [Plugins](@/docs/plugins.md)

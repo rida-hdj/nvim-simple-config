@@ -1,5 +1,6 @@
 +++
 title = "Keymaps"
+weight = 2
 +++
 
 All keyboard shortcuts are designed to be intuitive and consistent. The `Space` key acts as the leader key for most custom mappings.
